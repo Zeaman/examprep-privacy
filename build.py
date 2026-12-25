@@ -9,8 +9,8 @@ HEAD = """<!DOCTYPE html>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Privacy Policy - ExamPrep (YomTech)</title>
-  <meta name="description" content="Privacy policy for ExamPrep by YomTech Solutions on Android, on the web and on Windows." />
+  <title>Privacy Policy - ExamPrep-ET (YomTech)</title>
+  <meta name="description" content="Privacy policy for ExamPrep-ET by YomTech Solutions on Android, on the web and on Windows." />
   <style>
     :root { color-scheme: light dark; --page: #F4F7FA; --card: #FFFFFF; --text: #22303C; --quiet: #556575;
             --title: #0F446F; --line: #D5DEE6; --link: #13588F; }

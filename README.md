@@ -1,6 +1,6 @@
-# ExamPrep privacy policy (GitHub Pages)
+# ExamPrep-ET privacy policy (GitHub Pages)
 
-Public privacy policy for **ExamPrep by YomTech Solutions**: the Android app, the website and the Windows app.
+Public privacy policy for **ExamPrep-ET by YomTech Solutions**: the Android app, the website and the Windows app.
 
 **Live page:** https://zeaman.github.io/examprep-privacy/
 

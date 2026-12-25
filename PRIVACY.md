@@ -1,6 +1,6 @@
-# Privacy Policy for ExamPrep
+# Privacy Policy for ExamPrep-ET
 
-ExamPrep is made by **YomTech Solutions** (Amanuel Mihiret).  
+ExamPrep-ET is made by **YomTech Solutions** (Amanuel Mihiret).  
 Last updated: 25 December 2026
 
 ## In short
@@ -12,9 +12,9 @@ Last updated: 25 December 2026
 
 ## What this policy covers
 
-- **Android:** the ExamPrep app
-- **Web:** the ExamPrep website
-- **Windows:** the ExamPrep desktop app
+- **Android:** the ExamPrep-ET app
+- **Web:** the ExamPrep-ET website
+- **Windows:** the ExamPrep-ET desktop app
 
 The same rules apply to all three, unless we say otherwise below.
 
@@ -56,7 +56,7 @@ The website uses the storage of the browser, keeps the screen on during a paper 
 
 ## Children
 
-ExamPrep is for exam practice at school and university, including the Grade 12 entrance exam and the exit exams. It is not made for children under 13, and we do not knowingly collect data from them.
+ExamPrep-ET is for exam practice at school and university, including the Grade 12 entrance exam and the exit exams. It is not made for children under 13, and we do not knowingly collect data from them.
 
 ## Contact
 
