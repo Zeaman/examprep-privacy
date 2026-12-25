@@ -1,14 +1,9 @@
 # ExamPrep privacy policy (GitHub Pages)
 
-Public privacy policy for **ExamPrep by YomTech** across:
+Public privacy policy for **ExamPrep by YomTech Solutions**: the Android app, the website and the Windows app.
 
-- Android mobile app
-- Web app
-- Desktop app (in development)
+**Live page:** https://zeaman.github.io/examprep-privacy/
 
-**Live URL:**  
-https://zeaman.github.io/examprep-privacy/
+Use this address in store listings, on the website and in the apps.
 
-Use that HTTPS URL in store listings, the web About / footer, and desktop About screens.
-
-Source of truth: `PRIVACY.md` (mirrored in `index.html` for GitHub Pages).
+To change the policy, edit `PRIVACY.md`, set the date at its top, and run `python3 build.py`, which writes `index.html`.
