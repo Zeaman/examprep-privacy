@@ -27,6 +27,7 @@ These things are saved on your device or in your browser. We keep no copy of the
 - Your best result, if you let the app save it
 - From version 2 on: which questions you got right or wrong, so that missed questions can come back for practice
 - From version 2 on: the new questions that QevaNet writes for you. It makes them on your phone from the questions you missed, and the app forgets them when you close it.
+- From version 2 on: your reports. Under a text written by AI you can press Report. The text is then hidden, and the report is kept on your phone so that the text does not come back. It reaches us only if you press Send and send the email that opens.
 - From version 2 on: how well you know each skill in the maths tools TrigNet, AlgebraNet and CalcuNet. What you draw, type or photograph there is worked out on your device and is not kept.
 - The questions, the study tips and the lists of books that come with the app
 
